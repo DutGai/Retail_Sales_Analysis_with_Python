@@ -161,7 +161,8 @@ No sign that returning or loyalty customers spend more per line. Cash and M-Pesa
 | **Tools** | Python, Pandas, Jupyter Notebook |
 
 
-
-
-
 Run the notebooks in order: Exploring, Cleaning, then Analysing.
+
+
+Dut Gai Aguek
+Data Analyst
